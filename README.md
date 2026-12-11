@@ -2,7 +2,6 @@
 
 > What actually sets the nightly price of a London Airbnb: the flat, the postcode, or the badge on the host's profile? We analysed 46,204 listings in Orange Data Mining to find out.
 
-**Module:** COMP11122 Data Mining and Business Intelligence, University of the West of Scotland (2026/27, Term 1)
 **Tools:** Orange Data Mining, Python Script widgets
 **Data:** [Inside Airbnb](https://insideairbnb.com/), London listings, September 2026
 
@@ -212,15 +211,6 @@ That makes the model a good **starting benchmark for choosing a price**, and an 
 
 > Add your `.ows` Orange file and the report PDF to the folders above, and update this tree to match.
 
-## Team
-
-Group 11, University of the West of Scotland
-
-| Member | Focus |
-|---|---|
-| **Anmol Gursukh Singh Sodhi** | Data analysis and visualisation (charts, maps, interactive dashboards), interpretation, recommendations and next steps |
-| **Chirag Darshan Banglore Anand Kumar** | Orange regression and clustering workflow, model evaluation and written analysis |
-| **Kwame Mensah Achaempong** | Dataset selection and justification, pre-processing and exploratory data analysis |
 
 ## References
 
